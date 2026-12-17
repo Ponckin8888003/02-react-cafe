@@ -17,7 +17,7 @@ export default function VoteOptions({
       <button
         type="button"
         onClick={() => onVote("good")}
-        className={`${css.button} ${css.reset}`}
+        className={`${css.button}`}
       >
         Good
       </button>
@@ -36,7 +36,11 @@ export default function VoteOptions({
         Bad
       </button>
       {canReset && (
-        <button type="button" onClick={onReset} className={css.button}>
+        <button
+          type="button"
+          onClick={onReset}
+          className={`${css.button} ${css.reset}`}
+        >
           Reset
         </button>
       )}
